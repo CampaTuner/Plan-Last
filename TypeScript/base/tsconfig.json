@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "es2022", // Convert my TypeScript into JavaScript of this version.
+    "module": "es2022", // Use ES Modules (import/export) format"
+    "moduleResolution": "bundler", // Resolve imports like Vite/Webpack does
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "useUnknownInCatchVariables": true,
+    "skipLibCheck": true,
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": [ // Only compile files inside
+    "src"
+  ]
+}
