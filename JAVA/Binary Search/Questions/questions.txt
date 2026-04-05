@@ -1,0 +1,109 @@
+BINARY SEARCH COMPLETE PRACTICE QUESTIONS
+https://chatgpt.com/share/69c19a31-7018-8003-a50d-28d795452552
+
+------------------------------
+1. BASIC BINARY SEARCH
+------------------------------
+1. Implement Binary Search (iterative)
+2. Implement Binary Search (recursive)
+3. Return index of target or -1
+4. Count number of comparisons
+5. Find first occurrence of element
+6. Find last occurrence of element
+7. Find closest element to target
+8. Find floor of target
+9. Find ceil of target
+10. When to use binary search?
+11. Time complexity proof
+12. Overflow-safe mid calculation
+
+------------------------------
+2. BINARY SEARCH IN 2D ARRAY
+------------------------------
+1. Search element in row-wise sorted matrix
+2. Search in fully sorted matrix
+3. Search in row + column sorted matrix
+4. Find row containing target
+5. Flatten 2D → apply binary search
+6. Count occurrences in matrix
+7. Find median of row-wise sorted matrix
+
+------------------------------
+3. FIRST & LAST POSITION
+------------------------------
+1. Find first occurrence of element
+2. Find last occurrence of element
+3. Return [first, last] index
+4. Count occurrences using binary search
+5. Find first element ≥ target
+6. Find last element ≤ target
+
+------------------------------
+4. OCCURRENCE PROBLEMS
+------------------------------
+1. Count frequency of element
+2. Count duplicates in sorted array
+3. Find element appearing more than k times
+4. Find unique element in sorted array
+
+------------------------------
+5. PEAK / MOUNTAIN ARRAY
+------------------------------
+1. Find peak element
+2. Find peak in mountain array
+3. Find maximum element using BS
+4. Search in mountain array
+5. Find local minima
+6. Multiple peaks handling
+
+------------------------------
+6. ROTATED SORTED ARRAY
+------------------------------
+1. Search in rotated sorted array
+2. Find pivot index
+3. Find minimum in rotated array
+4. Count rotations
+5. Handle duplicates
+6. Search target with duplicates
+7. Find maximum element
+
+------------------------------
+7. ROOT PROBLEMS
+------------------------------
+1. Find square root using BS
+2. Find nth root of number
+3. Precision-based square root
+4. Cube root
+5. Kth root using binary search
+6. Floating-point binary search
+
+------------------------------
+8. BINARY SEARCH ON ANSWER
+------------------------------
+1. Distribute chocolates among students
+2. Allocate books
+3. Painter’s partition problem
+4. Place cows with max distance
+5. Place racers with max distance
+6. Wifi router placement
+7. Minimize maximum pages
+8. Split array largest sum
+9. Koko eating bananas
+10. Capacity to ship packages
+
+------------------------------
+9. PATTERN RECOGNITION
+------------------------------
+1. Sorted array → apply binary search
+2. Monotonic function → apply binary search
+3. Minimize / maximize → binary search on answer
+4. Large search space → binary search
+
+------------------------------
+10. MASTER LEVEL QUESTIONS
+------------------------------
+1. Median of two sorted arrays
+2. Kth smallest element in sorted matrix
+3. Find peak in infinite array
+4. Search in infinite sorted array
+5. Find smallest divisor given threshold
